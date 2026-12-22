@@ -1,5 +1,5 @@
 # Simule qual é melhor, abrir MEI, ficar no CPF ou virar Nano? Simule em 10 segundos e descubra onde sobra mais dinheiro no seu bolso
-[![Simule imposto em simulador2027](https://simulador2027.site/)]
+[![](https://simulador2027.site/)]
 
  
 
